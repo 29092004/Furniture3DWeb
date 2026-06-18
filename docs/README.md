@@ -39,6 +39,7 @@ Quy tắc gợi ý:
 - Custom hooks: bắt đầu bằng `use` (ví dụ `useFetch.js`).
 - Tách rõ presentation vs container components.
 
+```
 src/
 │
 ├── App.jsx
@@ -81,7 +82,7 @@ src/
     ├── axios.js
     ├── productApi.js
     └── authApi.js
-
+```
 
 Common dùng để viết các button dùng chung cho cả web
 Ví dụ: login là dùng riêng cho login thì không viết vào file common
@@ -92,6 +93,7 @@ Context, Hook,lib là cái file chứa xử lí logic và api
 App.jsx sẽ là trang router định tuyến cho mỗi trang khi tạo ở folder Page
 Ví dụ Page/Homepage.jsx sẽ phải định tuyến ở trang app.jsx 
 
+```
 ## Code ví dụ định tuyến ở App.jsx
 import { Routes, Route } from "react-router-dom";
 
@@ -114,7 +116,7 @@ function App() {
 }
 
 export default App;
-
+```
 
 ## Cách đặt tên nhánh push lên Git
 Git checkout -b Feature/tên chức năng
